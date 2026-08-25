@@ -50,6 +50,9 @@
             pkgs.gcc
 
             pkgs.python3
+
+            pkgs.alloy6
+            pkgs.quint
           ];
 
           PKG_CONFIG_PATH = "${pkgs.openssl.dev}/lib/pkgconfig";
